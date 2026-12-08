@@ -1,5 +1,5 @@
 # Concepts and Code: PCA (Principal Component Analysis
-The code associated with the PCA Concepts and Code Livestream
+The code associated with the [PCA Concepts and Code Livestream](https://youtube.com/live/euwIxfkAJMU?feature=share)
 
 Run the code!
 
